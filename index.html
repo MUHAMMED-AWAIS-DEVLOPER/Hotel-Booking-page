@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Hotel Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">LuxuryStay</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to LuxuryStay Hotel</h1>
+      <p>Experience comfort, luxury & peace</p>
+      <a href="#booking" class="btn">Book Now</a>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking" class="booking">
+    <h2>Book Your Stay</h2>
+    <form>
+      <div class="form-group">
+        <label>Check-in</label>
+        <input type="date" required>
+      </div>
+      <div class="form-group">
+        <label>Check-out</label>
+        <input type="date" required>
+      </div>
+      <div class="form-group">
+        <label>Guests</label>
+        <input type="number" min="1" value="1" required>
+      </div>
+      <button type="submit" class="btn">Check Availability</button>
+    </form>
+  </section>
+
+  <!-- Rooms Section -->
+  <section id="rooms" class="rooms">
+    <h2>Our Rooms</h2>
+    <div class="room-list">
+      <div class="room">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800" alt="Luxury Room">
+        <h3>Luxury Room</h3>
+        <p>Spacious king-sized bed, balcony view & free Wi-Fi.</p>
+        <span>$120/night</span>
+      </div>
+      <div class="room">
+        <img src="https://images.unsplash.com/photo-1591088398332-8a779f37fdfd?w=800" alt="Suite">
+        <h3>Executive Suite</h3>
+        <p>Private lounge, pool access & complimentary breakfast.</p>
+        <span>$200/night</span>
+      </div>
+      <div class="room">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800" alt="Deluxe Room">
+        <h3>Deluxe Room</h3>
+        <p>Modern amenities, cozy atmosphere & complimentary services.</p>
+        <span>$90/night</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@luxurystay.com | Phone: +92 300 1234567</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 LuxuryStay Hotel. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
